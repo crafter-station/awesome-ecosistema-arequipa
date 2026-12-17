@@ -44,7 +44,7 @@ Table of contents, category tables, Datos, Contribuir, and Licencia stay generat
 
 ## 5. Check
 
-`tests/test_readme_header.py` (and `assert_header` in the generator) require the H1 and all five `LINKS` URLs to be present in the generated README:
+`tests/test_readme_header.py` (and `assert_header` in the generator) require the H1 and all five `LINKS` URLs to be present in the generated README. The test also fails if `README.md` differs from the generator output or if a table-of-contents anchor does not match the id GitHub renders:
 
 ```bash
 python3 tests/test_readme_header.py

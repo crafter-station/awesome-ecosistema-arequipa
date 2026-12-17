@@ -6,8 +6,8 @@ R = pathlib.Path(__file__).resolve().parents[1]
 # Canonical public surfaces — keep URLs here, not scattered in the template.
 H1 = "Awesome Ecosistema de Innovación y Tecnología de Arequipa, Perú"
 LINKS = {
-    "Web": "https://arequipa-sillar-connect.lovable.app",
-    "Guía": "https://arequipa-sillar-connect.lovable.app/guia",
+    "Web": "https://ecosistemarequipa.com",
+    "Guía": "https://ecosistemarequipa.com/guia",
     "Notion": "https://ignacio-velasquez.notion.site/Directorio-Ecosistema-Arequipa-3f2da2435b468151bbadd79211050be0",
     "Mapa PamPam": "https://www.pampam.city/ecosistema-de-innovacion-de-arequipa-5cJmBIAEiXBQ0yQw4bfp",
     "Ranking TierMaker": "https://tiermaker.com/list/technology/ecosistema-de-innovacin-de-arequipa-19907354/6679308",
@@ -90,7 +90,9 @@ def links_block():
 
 
 def anchor(t):
-    return "#" + re.sub(r"[^\w\- ]", "", t.lower(), flags=re.U).replace(" ", "-")  # estilo GitHub: emoji+espacio => '-'
+    # Estilo GitHub: el emoji desaparece y solo se conserva U+FE0F (🛠️); el
+    # ZWJ de 👩‍💻 lo elimina GitHub, así que también se quita aquí.
+    return "#" + re.sub(r"[^\w\- \ufe0f]", "", t.lower()).replace(" ", "-")
 
 
 def cell(s):
@@ -127,13 +129,20 @@ def build_readme(data=None):
         "",
         f"**{len(D)} actores** · **{n_cov}** con foto real · cada entrada enlaza a su **fuente pública**. Créditos de imágenes en [`assets/covers/SOURCES.md`](assets/covers/SOURCES.md).",
         "",
+        f"Ranking por categoría en [Tier Maker]({LINKS['Ranking TierMaker']}).",
+        "",
         "## Contenido",
         "",
     ]
     for c, t in CATS:
         k = sum(1 for x in D if x["categoria"] == c)
         L.append(f"- [{t}]({anchor(t)}) ({k})")
-    L += ["- [Datos](#datos)", "- [Contribuir](#contribuir)", ""]
+    L += [
+        "- [Datos](#datos)",
+        f"- [Ranking por categoría (Tier Maker)]({LINKS['Ranking TierMaker']})",
+        "- [Contribuir](#contribuir)",
+        "",
+    ]
     for c, t in CATS:
         rows = sorted([x for x in D if x["categoria"] == c], key=lambda x: x["nombre"].lower())
         L += [f"## {t}", ""]
