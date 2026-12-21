@@ -232,6 +232,7 @@ _Sin actores verificados aún. ¿Conoces un fondo o red de inversión activa en 
 | <img src="assets/covers/jebi.jpg" width="120" alt=""> | [Jebi](https://jebi.ai/) | Startup arequipeña (desde 2019) de IA y visión por computadora para minería: monitoreo de dientes de cucharón (GET), desgaste y granulometría. Premio PERUMIN Hub 2025 ('Innovaciones exitosas'). | [🔗](https://jebi.ai/about) |
 | <img src="assets/covers/nanovida.jpg" width="120" alt=""> | **Nanovida** | Empresa biotecnológica arequipeña de productos con nanopartículas de cobre (desinfectantes y Nanovida Gel cicatrizante). Patente nacional de Indecopi (2025) para su gel; capital semilla de ProInnóvate. | [🔗](https://www.gob.pe/institucion/proinnovate/noticias/1208438-arequipenos-obtienen-patente-para-gel-que-triplica-la-velocidad-de-cicatrizacion-de-heridas-agudas) |
 | <img src="assets/covers/zamenis.jpg" width="120" alt=""> | **Zamenis** | Startup biomédica surgida en la UCSP; desarrolla MABIS, un brasier con imágenes por microondas para la detección temprana de anomalías mamarias. Financiada por ProInnóvate y seleccionada en el programa BAILA de JICA (Japón, 2025). | [🔗](https://www.gob.pe/institucion/proinnovate/noticias/1267815-investigadores-arequipenos-presentan-tecnologia-de-deteccion-temprana-de-cancer-de-mama-en-japon) |
+| [ReMynd](https://remyndai.com) | - | Desktop app giving your computer local photographic memory for you and your AI agents; ReMynd Teams gives teams weekly reports on replaceable busywork and workflows. | - |
 
 [⬆ volver](#contenido)
 
